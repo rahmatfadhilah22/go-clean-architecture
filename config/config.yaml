@@ -1,0 +1,6 @@
+app:
+  name: my-clean-app
+  port: 8080
+
+database:
+  dsn: "postgres://postgres:secret@localhost:5432/mydb?sslmode=disable"
